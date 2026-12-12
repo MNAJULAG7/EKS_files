@@ -470,7 +470,7 @@ This project provided practical experience in:
        alt="Event Booking Microservices Architecture"
        width="100%">
 </p>
-=
+
 ---
 ## Author
 
