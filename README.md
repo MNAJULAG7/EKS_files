@@ -463,7 +463,15 @@ This project provided practical experience in:
 - Cloud-native application deployment and troubleshooting.
 
 ---
+# Event Booking Application | Spring Boot Microservices & AWS
 
+<p align="center">
+  <img src="aws_eks_ticket.png"
+       alt="Event Booking Microservices Architecture"
+       width="100%">
+</p>
+=
+---
 ## Author
 
 **Manjula G**
